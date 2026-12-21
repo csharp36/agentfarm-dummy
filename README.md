@@ -1,2 +1,2 @@
 # agentfarm-dummy
-agentfarm-dummy
+agentfarm agents hello
